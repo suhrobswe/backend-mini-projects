@@ -1,0 +1,743 @@
+{
+	"info": {
+		"_postman_id": "1d81c866-0be0-4c88-b1f6-f861ddd3ebb0",
+		"name": "Nasiya-App",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40229061"
+	},
+	"item": [
+		{
+			"name": "admin",
+			"item": [
+				{
+					"name": "signin (login)",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMDg2NSwiZXhwIjoxNzU4MTU0MDY1fQ.19kMBY56Y1cd-w9LlPGJB4XCdMTb5kZl5IY1xIQGAZE",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"suhrob\",\n    \"password\": \"Suhrob1222!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/admin/signin",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"signin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all admins",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMDg2NSwiZXhwIjoxNzU4MTU0MDY1fQ.19kMBY56Y1cd-w9LlPGJB4XCdMTb5kZl5IY1xIQGAZE",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"suhrob\",\n    \"password\": \"Suhrob1222!\"\n}"
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/admin",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"admin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all admin with pagination",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMDg2NSwiZXhwIjoxNzU4MTU0MDY1fQ.19kMBY56Y1cd-w9LlPGJB4XCdMTb5kZl5IY1xIQGAZE",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"suhrob\",\n    \"password\": \"Suhrob1222!\"\n}"
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/admin/pagination",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"pagination"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get admin by id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMDg2NSwiZXhwIjoxNzU4MTU0MDY1fQ.19kMBY56Y1cd-w9LlPGJB4XCdMTb5kZl5IY1xIQGAZE",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"suhrob\",\n    \"password\": \"Suhrob1222!\"\n}"
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/admin/3",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update admin",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMDg2NSwiZXhwIjoxNzU4MTU0MDY1fQ.19kMBY56Y1cd-w9LlPGJB4XCdMTb5kZl5IY1xIQGAZE",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"admin123456\",\n    \"password\": \"AdminPass11!\",\n    \"email\": \"admin@gmail.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/admin/2",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "hard delete",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMDg2NSwiZXhwIjoxNzU4MTU0MDY1fQ.19kMBY56Y1cd-w9LlPGJB4XCdMTb5kZl5IY1xIQGAZE",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n   \"isActive\": false\n}"
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/admin/2",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "forgot-password",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMDg2NSwiZXhwIjoxNzU4MTU0MDY1fQ.19kMBY56Y1cd-w9LlPGJB4XCdMTb5kZl5IY1xIQGAZE",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"ssuhrobabdurazzoqov@gmail.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/admin/forgot-password",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"forgot-password"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "verify otp",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMDg2NSwiZXhwIjoxNzU4MTU0MDY1fQ.19kMBY56Y1cd-w9LlPGJB4XCdMTb5kZl5IY1xIQGAZE",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"ssuhrobabdurazzoqov@gmail.com\",\n    \"otp\": \"123456\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/admin/verify-otp",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"verify-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "reset-password",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMDg2NSwiZXhwIjoxNzU4MTU0MDY1fQ.19kMBY56Y1cd-w9LlPGJB4XCdMTb5kZl5IY1xIQGAZE",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"ssuhrobabdurazzoqov@gmail.com\",\n    \"newPassword\": \"NewPassword123!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/admin/reset-password",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"reset-password"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "store",
+			"item": [
+				{
+					"name": "get all store",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMTc5NywiZXhwIjoxNzU4MTU0OTk3fQ.fAiBueU_TR7Ee4hgrfd5RzD5At1PbgJkvhJJY16XzUs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/store",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"store"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create store",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMTc5NywiZXhwIjoxNzU4MTU0OTk3fQ.fAiBueU_TR7Ee4hgrfd5RzD5At1PbgJkvhJJY16XzUs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"login\": \"store_login\",\n  \"password\": \"Password123!\",\n  \"fullName\": \"sotuvchi sotucvchiyev\",\n  \"phoneNumber\": \"+998909998877\",\n  \"wallet\": 0,\n  \"role\": \"STORE\",\n  \"email\": \"ssuhrobabdurazzoqov6@gmail.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/store",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"store"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "sign in",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMTc5NywiZXhwIjoxNzU4MTU0OTk3fQ.fAiBueU_TR7Ee4hgrfd5RzD5At1PbgJkvhJJY16XzUs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"login\": \"store_login\",\n  \"password\": \"Password123!\",\n  \"fullName\": \"sotuvchi sotucvchiyev\",\n  \"phoneNumber\": \"+998909998877\",\n  \"wallet\": 0,\n  \"role\": \"STORE\",\n  \"email\": \"ssuhrobabdurazzoqov6@gmail.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/store/signin",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"store",
+								"signin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all store with pagination",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMTc5NywiZXhwIjoxNzU4MTU0OTk3fQ.fAiBueU_TR7Ee4hgrfd5RzD5At1PbgJkvhJJY16XzUs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"login\": \"store_login\",\n  \"password\": \"Password123!\",\n  \"fullName\": \"sotuvchi sotucvchiyev\",\n  \"phoneNumber\": \"+998909998877\",\n  \"wallet\": 0,\n  \"role\": \"STORE\",\n  \"email\": \"ssuhrobabdurazzoqov6@gmail.com\"\n}"
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/store/pagination",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"store",
+								"pagination"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMTc5NywiZXhwIjoxNzU4MTU0OTk3fQ.fAiBueU_TR7Ee4hgrfd5RzD5At1PbgJkvhJJY16XzUs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"login\": \"updatelogin\",\n  \"password\": \"UpdatePassword123!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/store/1",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"store",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "forgot-password",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMTc5NywiZXhwIjoxNzU4MTU0OTk3fQ.fAiBueU_TR7Ee4hgrfd5RzD5At1PbgJkvhJJY16XzUs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"email\": \"ssuhrobabdurazzoqov6@gmail.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/store/forgot-password",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"store",
+								"forgot-password"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "verify opt",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMTc5NywiZXhwIjoxNzU4MTU0OTk3fQ.fAiBueU_TR7Ee4hgrfd5RzD5At1PbgJkvhJJY16XzUs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"email\": \"ssuhrobabdurazzoqov6@gmail.com\",\n  \"otp\": \"654321\"\n  \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/store/verify-otp",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"store",
+								"verify-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "reset-password",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBY3RpdmUiOnRydWUsInJvbGUiOiJTVVBFUiBBRE1JTiIsImlhdCI6MTc1ODExMTc5NywiZXhwIjoxNzU4MTU0OTk3fQ.fAiBueU_TR7Ee4hgrfd5RzD5At1PbgJkvhJJY16XzUs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"email\": \"ssuhrobabdurazzoqov6@gmail.com\",\n  \"newPassword\": \"newPassword123!\"\n  \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://157.230.248.45:5050/api/v1/store/reset-password",
+							"protocol": "http",
+							"host": [
+								"157",
+								"230",
+								"248",
+								"45"
+							],
+							"port": "5050",
+							"path": [
+								"api",
+								"v1",
+								"store",
+								"reset-password"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
