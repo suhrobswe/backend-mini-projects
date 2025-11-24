@@ -1,0 +1,35 @@
+{"level":"error","message":"404 Page not found","timestamp":"31/07/2025, 16:24:29"}
+{"level":"error","message":"400 Kod noto‘g‘ri yoki muddati tugagan","timestamp":"31/07/2025, 16:25:17"}
+{"level":"error","message":"400 Kod noto‘g‘ri yoki muddati tugagan","timestamp":"31/07/2025, 16:25:28"}
+{"level":"error","message":"400 Kod noto‘g‘ri yoki muddati tugagan","timestamp":"31/07/2025, 16:26:02"}
+{"level":"error","message":"400 Kod noto‘g‘ri yoki muddati tugagan","timestamp":"31/07/2025, 16:26:03"}
+{"level":"error","message":"400 Kod noto‘g‘ri yoki muddati tugagan","timestamp":"31/07/2025, 16:26:04"}
+{"level":"error","message":"404 Page not found","timestamp":"31/07/2025, 16:28:07"}
+{"level":"error","message":"404 Email yoki parol noto'g'ri","timestamp":"31/07/2025, 16:28:12"}
+{"level":"error","message":"422 \"status\" must be one of [pending, completed, canceled]","timestamp":"31/07/2025, 16:58:51"}
+{"level":"error","message":"500 query.exac is not a function","timestamp":"31/07/2025, 17:23:42"}
+{"level":"error","message":"500 query.exac is not a function","timestamp":"31/07/2025, 17:24:09"}
+{"level":"error","message":"500 query.exac is not a function","timestamp":"31/07/2025, 17:24:23"}
+{"level":"error","message":"500 query.exac is not a function","timestamp":"31/07/2025, 17:24:25"}
+{"level":"error","message":"500 query.exac is not a function","timestamp":"31/07/2025, 17:24:26"}
+{"level":"error","message":"500 query.exac is not a function","timestamp":"31/07/2025, 17:24:27"}
+{"level":"error","message":"500 query.exac is not a function","timestamp":"31/07/2025, 17:24:28"}
+{"level":"error","message":"500 query.exac is not a function","timestamp":"31/07/2025, 17:24:28"}
+{"level":"error","message":"500 Cannot populate path `course` because it is not in your schema. Set the `strictPopulate` option to false to override.","timestamp":"31/07/2025, 17:25:36"}
+{"level":"error","message":"500 Cannot populate path `courses` because it is not in your schema. Set the `strictPopulate` option to false to override.","timestamp":"31/07/2025, 17:26:59"}
+{"level":"error","message":"500 Cannot populate path `Courses` because it is not in your schema. Set the `strictPopulate` option to false to override.","timestamp":"31/07/2025, 17:27:41"}
+{"level":"error","message":"500 Cannot populate path `ownerId,` because it is not in your schema. Set the `strictPopulate` option to false to override.","timestamp":"31/07/2025, 17:35:38"}
+{"level":"error","message":"500 Cannot populate path `Owner,` because it is not in your schema. Set the `strictPopulate` option to false to override.","timestamp":"31/07/2025, 17:36:21"}
+{"level":"error","message":"500 Cannot populate path `ownerId,` because it is not in your schema. Set the `strictPopulate` option to false to override.","timestamp":"31/07/2025, 17:36:30"}
+{"level":"error","message":"500 Schema hasn't been registered for model \"Owner\".\nUse mongoose.model(name, schema)","timestamp":"31/07/2025, 17:37:07"}
+{"level":"error","message":"500 Cannot populate path `Owner` because it is not in your schema. Set the `strictPopulate` option to false to override.","timestamp":"31/07/2025, 17:37:34"}
+{"level":"error","message":"500 Schema hasn't been registered for model \"Owner\".\nUse mongoose.model(name, schema)","timestamp":"31/07/2025, 17:37:39"}
+{"level":"error","message":"500 Schema hasn't been registered for model \"Owner\".\nUse mongoose.model(name, schema)","timestamp":"31/07/2025, 17:38:33"}
+{"level":"error","message":"500 Cannot populate path `OwnerCourse` because it is not in your schema. Set the `strictPopulate` option to false to override.","timestamp":"31/07/2025, 17:38:41"}
+{"level":"error","message":"500 Schema hasn't been registered for model \"Owner\".\nUse mongoose.model(name, schema)","timestamp":"31/07/2025, 17:39:45"}
+{"level":"error","message":"500 Schema hasn't been registered for model \"Owner\".\nUse mongoose.model(name, schema)","timestamp":"31/07/2025, 17:41:14"}
+{"level":"error","message":"500 Schema hasn't been registered for model \"Owner\".\nUse mongoose.model(name, schema)","timestamp":"31/07/2025, 17:41:39"}
+{"level":"error","message":"500 Schema hasn't been registered for model \"Owner\".\nUse mongoose.model(name, schema)","timestamp":"31/07/2025, 17:41:40"}
+{"level":"error","message":"500 Cannot populate path `Course` because it is not in your schema. Set the `strictPopulate` option to false to override.","timestamp":"31/07/2025, 17:47:26"}
+{"level":"error","message":"500 Cannot populate path `category` because it is not in your schema. Set the `strictPopulate` option to false to override.","timestamp":"31/07/2025, 17:48:12"}
+{"level":"error","message":"500 Cannot populate path `categoryId` because it is not in your schema. Set the `strictPopulate` option to false to override.","timestamp":"31/07/2025, 17:48:20"}

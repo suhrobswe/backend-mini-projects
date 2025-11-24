@@ -1,0 +1,1044 @@
+{
+	"info": {
+		"_postman_id": "4d448767-3b4c-4387-890f-fe38b20eb486",
+		"name": "online-course",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40229061"
+	},
+	"item": [
+		{
+			"name": "admin",
+			"item": [
+				{
+					"name": "get all",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"Suhrob\",\n    \"password\": \"suhrob123!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/admin",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"admin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get by id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"Suhrob\",\n    \"password\": \"suhrob123!\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/admin/687f6ad4e9b4552769f2a378",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"admin",
+								"687f6ad4e9b4552769f2a378"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"Admin104\",\n    \"email\": \"admin104@gmail.com\",\n    \"password\": \"Admin12345!\"\n\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/admin",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"admin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "sign in",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"Admin100\",\n    \"password\": \"Admin12345!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/admin/signin",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"admin",
+								"signin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "sign out",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{baseUrl}}/admin/signout",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"admin",
+								"signout"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update password",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n   \"password\": \"abdursodhfajS12!!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/admin/password/688368c71086d142c9814c89",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"admin",
+								"password",
+								"688368c71086d142c9814c89"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "req limit",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"Admin200\",\n    \"password\": \"Admin12345!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/admin/signin",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"admin",
+								"signin"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "owner-course",
+			"item": [
+				{
+					"name": "get all owner-course",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/owner-course",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"owner-course"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "owner-course create",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"ssuhrobabdurazzoqov@gmail.com\",\n    \"phoneNumber\": \"+9980515200\",\n    \"fullName\": \"Suhrob ABdurazzoqov\",\n     \"password\": \"Suhrob123!\",\n    \"wallet\": 100000,\n    \"description\": \"Salom men ABdurazzoqov Suhrob Nodejs Software engineer\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/owner-course",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"owner-course"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get by id owner-course",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/owner-course/6888abbf7adceeacaac84d98",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"owner-course",
+								"6888abbf7adceeacaac84d98"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "category create",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "elektronika",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "postman-cloud:///1f05256f-50b5-40f0-8e0d-a4898a73d597"
+								},
+								{
+									"key": "",
+									"type": "file",
+									"src": [],
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/category",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"category"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all category",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "elektronika",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "postman-cloud:///1f05256f-50b5-40f0-8e0d-a4898a73d597"
+								},
+								{
+									"key": "",
+									"type": "file",
+									"src": [],
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/category",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"category"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "category get by id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "elektronika",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "postman-cloud:///1f05256f-50b5-40f0-8e0d-a4898a73d597"
+								},
+								{
+									"key": "",
+									"type": "file",
+									"src": [],
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/category/6888b4cf96effe65a1ebfde6",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"category",
+								"6888b4cf96effe65a1ebfde6"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "course create",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "laptop",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "postman-cloud:///1f06c759-9a50-4e70-b5e2-36143790dcbf"
+								},
+								{
+									"key": "description",
+									"value": "sfdgkjvnesdkgfdkjsgnfkjsdnkjfdn",
+									"type": "text"
+								},
+								{
+									"key": "price",
+									"value": "5000000",
+									"type": "text"
+								},
+								{
+									"key": "ownerId",
+									"value": "6888abbf7adceeacaac84d98",
+									"type": "text"
+								},
+								{
+									"key": "categoryId",
+									"value": "6888b4cf96effe65a1ebfde6",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/course",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"course"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "send otp to email",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"ssuhrobabdurazzoqov@gmail.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/owner-course/forget-password",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"owner-course",
+								"forget-password"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "confirm otp",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"ssuhrobabdurazzoqov@gmail.com\",\n    \"otp\": \"618058\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/owner-course/confirm-otp",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"owner-course",
+								"confirm-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "newPassword",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"ssuhrobabdurazzoqov@gmail.com\",\n    \"newPassword\": \"Abdurazzokov123!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/admin/confirm-password",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"admin",
+								"confirm-password"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "course",
+			"item": [
+				{
+					"name": "get all",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/course",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"course"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get by id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/course/6888bb7802eb50c34fa466a9",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"course",
+								"6888bb7802eb50c34fa466a9"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "course-video",
+			"item": [
+				{
+					"name": "create video",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "nodejsni o'rganish",
+									"type": "text"
+								},
+								{
+									"key": "video",
+									"type": "file",
+									"src": "/home/suhrob/Videos/Screencasts/Screencast from 2025-07-29 18-05-07.webm"
+								},
+								{
+									"key": "courseId",
+									"value": "6888bb7802eb50c34fa466a9",
+									"type": "text"
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/video",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"video"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/video",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"video"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get by id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/video/688b371f514b23d2de38edfa",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"video",
+								"688b371f514b23d2de38edfa"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "client",
+			"item": [
+				{
+					"name": "signin (ik marotaba kirish)",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"qosimovmirjalol829@gmail.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/client/signin",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"client",
+								"signin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "set-password",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"clientId\": \"688b51dfaf1ec5e3aa2c27cb\", \n  \"otp\": \"846045\",                       \n  \"password\": \"Dinmuhammad123!\",         \n  \"fullName\": \"DInmuhammad Qosimov\",      \n  \"phoneNumber\": \"+998901234567\"          \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/client/set-password",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"client",
+								"set-password"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"ssuhrobabdurazzoqov@gmail.com\",\n    \"password\": \"Suhrob123!!\"\n}"
+						},
+						"url": {
+							"raw": "{{url}}/client",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"client"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get by id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"ssuhrobabdurazzoqov@gmail.com\",\n    \"password\": \"Suhrob123!!\"\n}"
+						},
+						"url": {
+							"raw": "{{url}}/client/688b4d47dbc4b85664d7a769",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"client",
+								"688b4d47dbc4b85664d7a769"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "2-MAROTABA KIRSA SIGNIN",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"qosimovmirjalol829@gmail.com\",\n    \"password\": \"Dinmuhammad123!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/client/signin",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"client",
+								"signin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "forget-password",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"qosimovmirjalol829@gmail.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/client/forget-password",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"client",
+								"forget-password"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "confirm-otp",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"qosimovmirjalol829@gmail.com\",\n    \"otp\": \"520356\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/client/confirm-otp",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"client",
+								"confirm-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "confirm-password",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"qosimovmirjalol829@gmail.com\",\n    \"newPassword\": \"Qosimov123!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/client/confirm-password",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"client",
+								"confirm-password"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "yangi parol bn kirsa",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"qosimovmirjalol829@gmail.com\",\n    \"password\": \"Qosimov123!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/client/signin",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"client",
+								"signin"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "order",
+			"item": [
+				{
+					"name": "New Request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"clientId\": \"688b51dfaf1ec5e3aa2c27cb\",\n    \"courseId\": \"6888bb7802eb50c34fa466a9\",\n    \"status\": \"pending\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/order",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"order"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"clientId\": \"688b51dfaf1ec5e3aa2c27cb\",\n    \"courseId\": \"6888bb7802eb50c34fa466a9\",\n    \"status\": \"pending\"\n}"
+						},
+						"url": {
+							"raw": "{{url}}/order",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"order"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get by id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"clientId\": \"688b51dfaf1ec5e3aa2c27cb\",\n    \"courseId\": \"6888bb7802eb50c34fa466a9\",\n    \"status\": \"pending\"\n}"
+						},
+						"url": {
+							"raw": "{{url}}/order/688b5a87fdf0285dd27b753e",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"order",
+								"688b5a87fdf0285dd27b753e"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
